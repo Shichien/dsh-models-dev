@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-A host-side plugin for [DeepSeek Harness (DSH)](https://github.com/DeepSeekAI/DeepSeek-Harness) that discovers models exposed by configured gateways, routes new models to the matching API protocol, and fills in model-specific reasoning effort levels.
+A host-side plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) that discovers models exposed by configured gateways, routes new models to the matching API protocol, and fills in model-specific reasoning effort levels.
 
 > New model entries are appended through DSH's configuration editor. Existing entries are left untouched. A fresh install starts in dry-run mode.
 
