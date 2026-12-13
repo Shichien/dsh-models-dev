@@ -1,0 +1,18 @@
+# Bundle patch for dsh-model-autosync: inserts the plugin's Host row.
+#
+# The row is what reads each gateway's /models listing on page open and appends
+# the models your configuration does not know yet. Profile overrides work the
+# usual way — repeat `id: model-autosync` in the profile's own patch file.
+#
+# The defaults below are the safe ones: `dryRun: true` means a fresh install
+# reports what it would add without touching your model configuration. Flip it
+# to false once you have read one report.
+- insert:
+    - id: model-autosync
+      name: 'dsh-model-autosync'
+      config:
+        enabled: true
+        dryRun: true
+        syncOnStartup: true
+        syncOnPageOpen: true
+        minIntervalMs: 60000
