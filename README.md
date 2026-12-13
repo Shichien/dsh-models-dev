@@ -1,5 +1,19 @@
 # DSH Model Auto Sync
 
+<p align="center">
+  <img src="assets/logo.svg" alt="DSH Model Auto Sync logo" width="128" height="128" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shichien/dsh-models-dev/actions/workflows/test.yml"><img alt="Tests" src="https://github.com/Shichien/dsh-models-dev/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Shichien/dsh-models-dev?style=flat"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/Shichien/dsh-models-dev?style=flat"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Shichien/dsh-models-dev"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/releases"><img alt="Package version" src="https://img.shields.io/github/package-json/v/Shichien/dsh-models-dev?filename=package.json"></a>
+</p>
+
+<p align="center"><a href="https://star-history.com/#Shichien/dsh-models-dev&Date"><img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Shichien/dsh-models-dev&type=Date" width="600"></a></p>
+
 [简体中文](README.zh-CN.md)
 
 A host-side plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) that discovers models exposed by configured gateways, routes new models to the matching API protocol, and fills in model-specific reasoning effort levels.

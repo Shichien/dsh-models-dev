@@ -1,5 +1,19 @@
 # dsh-model-autosync
 
+<p align="center">
+  <img src="assets/logo.svg" alt="DSH Model Auto Sync 项目图标" width="128" height="128" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shichien/dsh-models-dev/actions/workflows/test.yml"><img alt="自动测试" src="https://github.com/Shichien/dsh-models-dev/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Shichien/dsh-models-dev?style=flat"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/network/members"><img alt="Forks" src="https://img.shields.io/github/forks/Shichien/dsh-models-dev?style=flat"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/blob/main/LICENSE"><img alt="许可证" src="https://img.shields.io/github/license/Shichien/dsh-models-dev"></a>
+  <a href="https://github.com/Shichien/dsh-models-dev/releases"><img alt="包版本" src="https://img.shields.io/github/package-json/v/Shichien/dsh-models-dev?filename=package.json"></a>
+</p>
+
+<p align="center"><a href="https://star-history.com/#Shichien/dsh-models-dev&Date"><img alt="Star History 星标趋势" src="https://api.star-history.com/svg?repos=Shichien/dsh-models-dev&type=Date" width="600"></a></p>
+
 [English](README.md)
 
 DSH 插件（Host 侧，无前端产物）。**每次打开 DSH 页面时**，自动把第三方网关 `/models` 里新增的模型同步进模型配置，按家族各自走对应端点，并补好思考强度。

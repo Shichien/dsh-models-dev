@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">DSH Model Auto Sync</title>
+  <desc id="desc">A model constellation connected to a synchronization loop.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="1" stop-color="#163a5f"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#63e6be"/>
+      <stop offset="1" stop-color="#74c0fc"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#bg)"/>
+  <path d="M31 75a37 37 0 0 1 63-27" fill="none" stroke="url(#arc)" stroke-linecap="round" stroke-width="7"/>
+  <path d="m90 37 9 11-14 2" fill="none" stroke="#74c0fc" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <path d="M97 53a37 37 0 0 1-63 27" fill="none" stroke="url(#arc)" stroke-linecap="round" stroke-width="7"/>
+  <path d="m38 91-9-11 14-2" fill="none" stroke="#63e6be" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <circle cx="64" cy="64" r="8" fill="#fff"/>
+  <circle cx="47" cy="49" r="5" fill="#74c0fc"/>
+  <circle cx="82" cy="79" r="5" fill="#63e6be"/>
+  <path d="m47 49 17 15 18 15" fill="none" stroke="#d0ebff" stroke-linecap="round" stroke-width="2" opacity=".8"/>
+</svg>
